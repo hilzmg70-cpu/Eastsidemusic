@@ -1,0 +1,13 @@
+
+body { margin: 0; font-family: sans-serif; }
+.download-btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  background: red;
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+audio { width: 100%; }
